@@ -1,0 +1,3 @@
+namespace PatientStatusApp.Application.Notifications.UseCases.MarkAllNotificationsRead;
+
+public sealed record MarkAllNotificationsReadCommand(int DoctorUserId);

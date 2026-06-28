@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="PatientStatusApp.Api/PatientStatusApp.Api.csproj" />
+  <Project Path="PatientStatusApp.Application/PatientStatusApp.Application.csproj" />
+  <Project Path="PatientStatusApp.ArchitectureTests/PatientStatusApp.ArchitectureTests.csproj" />
+  <Project Path="PatientStatusApp.Domain/PatientStatusApp.Domain.csproj" />
+  <Project Path="PatientStatusApp.Infrastructure/PatientStatusApp.Infrastructure.csproj" />
+</Solution>

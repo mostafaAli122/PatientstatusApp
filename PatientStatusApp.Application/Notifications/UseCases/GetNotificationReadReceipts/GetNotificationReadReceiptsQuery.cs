@@ -1,0 +1,3 @@
+namespace PatientStatusApp.Application.Notifications.UseCases.GetNotificationReadReceipts;
+
+public sealed record GetNotificationReadReceiptsQuery(int NotificationId);
